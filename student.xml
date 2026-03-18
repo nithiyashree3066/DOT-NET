@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<students>
+
+	<student>
+		<id>1</id>
+		<name>Ramyaa</name>
+		<department>Zoology</department>
+	</student>
+
+	<student>
+		<id>2</id>
+		<name>Sinduja</name>
+		<department>Chemistry</department>
+	</student>
+
+	<student>
+		<id>3</id>
+		<name>Nova</name>
+		<department>Mathematics</department>
+	</student>
+
+</students>
